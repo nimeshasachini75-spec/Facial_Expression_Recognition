@@ -1,0 +1,4 @@
+Learning Rate,Best Validation Accuracy,Best Epoch
+0.0001,49.55,20
+0.001,52.35,7
+0.01,40.67,14
