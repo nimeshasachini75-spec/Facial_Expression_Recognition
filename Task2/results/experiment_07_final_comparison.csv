@@ -1,6 +1,0 @@
-Model,Best Epoch,Training Accuracy,Validation Accuracy,Validation Loss,Generalization Gap
-Baseline CNN,7,74.93,52.35,1.4346,22.58
-Dropout CNN,14,73.07,53.95,1.4328,19.12
-Data Augmentation CNN,13,64.07,56.5,1.2193,7.57
-Weight Decay CNN,5,61.66,52.42,1.2738,9.24
-Batch Normalization CNN,8,97.51,54.06,1.9436,43.45
