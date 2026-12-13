@@ -1,0 +1,19 @@
+FINAL TEST DATASET EVALUATION
+
+Best Epoch: 13
+Validation Accuracy: 56.50%
+Test Accuracy: 55.91%
+
+              precision    recall  f1-score   support
+
+       angry     0.5190    0.3998    0.4517       958
+     disgust     0.4390    0.4865    0.4615       111
+        fear     0.4738    0.2559    0.3323      1024
+       happy     0.6921    0.8224    0.7517      1774
+     neutral     0.4947    0.5637    0.5269      1233
+         sad     0.4022    0.4683    0.4328      1247
+    surprise     0.7209    0.6931    0.7067       831
+
+    accuracy                         0.5591      7178
+   macro avg     0.5345    0.5271    0.5234      7178
+weighted avg     0.5530    0.5591    0.5481      7178

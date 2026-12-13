@@ -1,0 +1,15 @@
+LEARNING RATE EXPERIMENT REPORT
+==================================================
+
+Learning Rate: 0.0001
+Best Validation Accuracy: 49.55%
+Best Epoch: 20
+
+Learning Rate: 0.001
+Best Validation Accuracy: 52.35%
+Best Epoch: 7
+
+Learning Rate: 0.01
+Best Validation Accuracy: 40.67%
+Best Epoch: 14
+

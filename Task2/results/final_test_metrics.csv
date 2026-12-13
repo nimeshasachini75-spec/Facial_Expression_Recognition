@@ -1,0 +1,5 @@
+Metric,Value
+Test Accuracy,55.91
+Best Epoch,13
+Validation Accuracy,56.49599442702891
+Test Samples,7178
